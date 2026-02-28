@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Quiz · All options fixed</title>
+    <link rel="stylesheet" href="quize_app.css">
+</head>
+<body>
+<div class="card">
+
+    <!-- WELCOME SCREEN -->
+    <div id="welcome" class="screen welcome active">
+        <h1>Welcome To My Quize</h1>
+        <div class="rules">
+            ⏱️ 30 seconds per question<br>
+            ⏩ Timeout = auto next + incorrect<br>
+            ❌ Unanswered will be counted <br>
+            👉 There wull be total 5 questions 
+        </div>
+        <button class="start-btn" id="start">START</button>
+    </div>
+
+    <!-- QUIZ SCREEN -->
+    <div id="quiz" class="screen">
+        <div class="header">
+            <span class="title"> Quiz Application</span>
+            <div class="timer-box">
+                <span>⏳</span>
+                <span class="timer" id="timer">30 s</span>
+            </div>
+        </div>
+        <div class="q-num" id="qNum">1.</div>
+        <div class="question" id="question">What does HTML stand for?</div>
+        <div class="options" id="options"></div>
+        <div class="bottom">
+            <span class="progress" id="progress">1 of 5 Questions</span>
+            <button class="next" id="next">Next </button>
+        </div>
+    </div>
+
+    <!-- RESULT SCREEN -->
+    <div id="result" class="screen result">
+        <h2>QUIZ done👍</h2>
+        <div class="score" id="score">0 / 5</div>
+        <div class="unanswered" id="unanswered">0 unanswered</div>
+        <button class="restart" id="restart">please try again</button>
+    </div>
+</div>
+
+<script src="quize.js"></script>
+</body>
+</html>
